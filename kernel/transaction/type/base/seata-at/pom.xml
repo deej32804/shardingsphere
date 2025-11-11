@@ -30,6 +30,7 @@
         <seata.version>2.5.0</seata.version>
         <commons-lang.version>2.6</commons-lang.version>
         <httpcore5.version>5.3.4</httpcore5.version>
+        <netty.version>4.2.7.Final</netty.version>
     </properties>
     
     <dependencyManagement>
@@ -54,6 +55,16 @@
                 <groupId>org.apache.httpcomponents.core5</groupId>
                 <artifactId>httpcore5</artifactId>
                 <version>${httpcore5.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>io.netty</groupId>
+                <artifactId>netty-all</artifactId>
+                <version>${netty.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>io.netty</groupId>
+                <artifactId>netty-codec-smtp</artifactId>
+                <version>${netty.version}</version>
             </dependency>
         </dependencies>
     </dependencyManagement>
